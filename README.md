@@ -2,6 +2,8 @@
 
 SPP is a Windows desktop player for Suno playlists. This repository publishes binaries only — the source code is not published here.
 
+![SPP screenshot](docs/screenshot.png)
+
 [日本語版 README](README.ja.md)
 
 ## Getting started
