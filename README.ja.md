@@ -4,6 +4,8 @@
 
 Suno のプレイリストを再生する Windows デスクトップアプリ **SPP** のバイナリ配布用リポジトリです。ソースコードは公開していません。
 
+![SPP の画面](docs/screenshot.png)
+
 ## 使い方
 
 1. [Releases](https://github.com/to4kawa/spp-release/releases) から `suno-player.exe` をダウンロードします。
