@@ -1,5 +1,7 @@
 # SPP — Suno Playlist Player (Windows)
 
+**Native Rust + GPUI desktop app — smooth scrolling and instant search (including `/` meta filters) even on huge 800–1,000+ track playlists.**
+
 SPP is a Windows desktop player for Suno playlists. This repository publishes binaries only — the source code is not published here.
 
 ![SPP screenshot](docs/screenshot.png)
