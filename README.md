@@ -1,34 +1,36 @@
 # SPP — Suno Playlist Player (Windows)
 
-Suno のプレイリストを再生する Windows デスクトップアプリ **SPP** のバイナリ配布用リポジトリです。ソースコードは公開していません。
+SPP is a Windows desktop player for Suno playlists. This repository publishes binaries only — the source code is not published here.
 
-## 使い方
+[日本語版 README](README.ja.md)
 
-1. [Releases](../../releases) から `suno-player.exe` をダウンロードします。
-2. 好きなフォルダに置いてダブルクリックで起動します。
-3. 初回起動時に Windows の警告が出る場合は **「詳細情報」→「実行」** を選んでください（未署名 exe のため）。
+## Getting started
 
-## 動かすために必要なもの
+1. Download `suno-player.exe` from [Releases](../../releases).
+2. Put it in any folder and double-click to launch.
+3. On first launch Windows may show a warning. Choose **More info → Run anyway** (the executable is unsigned).
+
+## Requirements
 
 - Windows 10 / 11
-- **Node.js**（歌詞の同期に `node` を子プロセスで呼びます。無い場合も再生自体は動きます）
-- `ffmpeg` は予備経路のみ。内蔵デコーダ（Opus / AAC）で開けない形式のときだけ使います
+- **Node.js** — used as a child process for lyrics sync. Playback works without it.
+- `ffmpeg` is only a fallback, used when the built-in decoders (Opus / AAC) cannot open a file.
 
-## できること
+## Features
 
-- プレイリスト URL を貼って取り込み（公開プレイリストは URL 直接、非公開は MCP JSON を貼る）
-- 検索・並び替え・右クリックメニュー・JA / EN 切り替え
-- ジャケから取った色でスペクトラム・歌詞・再生中の行を彩る
-- Suno の曲を復号して再生（ダウンロードクレジットは消费しません）
+- Paste a playlist URL to import it (public playlists by URL; private ones via MCP JSON)
+- Search, reorder, right-click menu, JA / EN switching
+- Accent colors sampled from cover art for the spectrum, lyrics and the playing row
+- Decode and play Suno tracks without spending download credits
 
-## ファイル
+## Files
 
-| ファイル | 中身 |
+| File | Contents |
 |---|---|
-| `suno-player.exe` | 本体（release ビルド） |
-| `SHA256SUMS.txt` | 本体の SHA-256 |
-| `THIRD_PARTY_NOTICES.md` | 依存クレートのライセンス一覧 |
+| `suno-player.exe` | Release build of the app |
+| `SHA256SUMS.txt` | SHA-256 of the executable |
+| `THIRD_PARTY_NOTICES.md` | License list of bundled dependencies |
 
-## ライセンス
+## License
 
-依存クレートのライセンスは `THIRD_PARTY_NOTICES.md` を参照してください。MPL-2.0 のクレート（symphonia 系など）は無改修で利用しており、ソースは各クレートの配布元で入手できます。
+See `THIRD_PARTY_NOTICES.md`. MPL-2.0 crates (symphonia and friends) are used unmodified; their source is available from the original distributors.
